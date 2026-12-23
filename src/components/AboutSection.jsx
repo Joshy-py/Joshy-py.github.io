@@ -19,7 +19,7 @@ export const AboutSection = () => {
                     </p>
 
                     <p className="text-muted-foreground">
-                        I like projects where software meets hardware. I've programmed Arduino controllers for a model railroad simulation and written my own operating system for an STM32 board. On campus, I'm Corporate Chair of Kappa Theta Pi, a professional technology fraternity, where I connect members with tech companies.
+                        I like projects where software meets hardware. I've programmed Arduino controllers for a model railroad simulation and written my own operating system for an STM32 board. On campus, I served as Corporate Chair of Kappa Theta Pi, a professional technology fraternity, where I connected members with tech companies.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
