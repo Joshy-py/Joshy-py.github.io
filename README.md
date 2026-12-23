@@ -2,7 +2,7 @@
 
 My silly personal website, live at **[joshy-py.github.io](https://joshy-py.github.io/)**.
 
-It's a single-page portfolio built with [React](https://react.dev/), [Vite](https://vite.dev/) and [Tailwind CSS](https://tailwindcss.com/). It's still a work in progress.
+ built with [React](https://react.dev/), [Vite](https://vite.dev/) and [Tailwind CSS](https://tailwindcss.com/).
 
 ## Running it locally
 
@@ -15,19 +15,15 @@ npm install
 npm run dev
 ```
 
-Then open the URL it prints (usually `http://localhost:5173`).
+Then open the URL it prints, usually `http://localhost:5173`
 
-| Command | What it does |
-| --- | --- |
 | `npm run dev` | Starts the dev server with live reload |
 | `npm run build` | Builds the site into `dist/` |
 | `npm run preview` | Serves the built site locally |
 | `npm run lint` | Runs ESLint |
 
-## What's in here
+## What's in the repo
 
-| Path | What it is |
-| --- | --- |
 | `src/pages/` | The home page and the not-found page |
 | `src/components/` | Page sections, navbar, theme toggle and star background |
 | `src/index.css` | Tailwind setup, theme colors and animations |
@@ -35,9 +31,9 @@ Then open the URL it prints (usually `http://localhost:5173`).
 | `public/` | Files served as they are: the tab icon and my resume |
 | `.github/workflows/deploy.yml` | Builds and deploys the site |
 
-## Updating the content
+## Making Updates
 
-- **Projects:** add an entry to the `projects` list in `src/components/ProjectsSection.jsx`. `image` and `repo` are optional, but a project without an `image` needs an `icon`.
+- **Projects:** add an entry to the `projects` list in `src/components/ProjectsSection.jsx`. `image` and `repo` are optional, but a project without an `image` needs will use an `icon` instead.
 - **Skills:** edit the `skillGroups` list in `src/components/SkillsSection.jsx`.
 - **Contact links:** edit the `contacts` list in `src/components/ContactSection.jsx`.
 - **Resume:** replace `public/Joshua_Akoda_Resume.pdf`, keeping the same file name.
