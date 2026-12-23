@@ -1,3 +1,4 @@
+import { Cpu } from "lucide-react";
 import mealbotImage from "@/projects/mealbot_output.png";
 
 const projects = [
@@ -8,6 +9,13 @@ const projects = [
         image: mealbotImage,
         imageAlt: "MealBot home screen with meal prep prompt suggestions and a chat box",
         tags: ["Python", "React", "Flask", "Tailwind CSS", "Gemini API"]
+    },
+    {
+        id: 2,
+        title: "Custom Operating System",
+        description: "A bare-metal operating system written in Rust for an STM32-based ARM board. It has a priority-based preemptive task scheduler, static memory management, and custom interrupt handlers and drivers for UART and I2C.",
+        icon: Cpu,
+        tags: ["Rust", "ARM", "STM32", "Embedded Systems"]
     }
 ]
 
@@ -19,19 +27,25 @@ export const ProjectsSection = () => {
                 Featured <span className="text-primary">Projects</span>
             </h2>
 
-            <div className="flex flex-wrap justify-center gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {projects.map((project) => (
                     <div
                     key={project.id}
-                    className="card-hover bg-card border border-border rounded-xl overflow-hidden w-full max-w-xl text-left"
+                    className="card-hover bg-card border border-border rounded-xl overflow-hidden text-left"
                     >
-                        <img
-                        src={project.image}
-                        alt={project.imageAlt}
-                        width={1918}
-                        height={1126}
-                        className="w-full h-auto border-b border-border"
-                        />
+                        {project.image ? (
+                            <img
+                            src={project.image}
+                            alt={project.imageAlt}
+                            width={1918}
+                            height={1126}
+                            className="w-full h-auto border-b border-border"
+                            />
+                        ) : (
+                            <div className="aspect-[1918/1126] flex items-center justify-center bg-primary/10 border-b border-border">
+                                <project.icon className="h-20 w-20 text-primary" />
+                            </div>
+                        )}
                         <div className="p-6">
                             <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
                             <p className="text-muted-foreground mb-4">{project.description}</p>
