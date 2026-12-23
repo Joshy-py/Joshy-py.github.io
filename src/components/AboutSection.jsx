@@ -15,7 +15,7 @@ export const AboutSection = () => {
                     <h3 className="text-2xl font-semibold">Passionate Full-Stack Developer & Embedded Systems Engineer</h3>
 
                     <p className="text-muted-foreground">
-                        I'm a computer engineering student at the University of Maryland, graduating in May 2028. I work across the stack, from React front ends and Flask APIs down to bare-metal Rust on ARM boards.
+                        I'm a computer engineering student at the University of Maryland, graduating in May 2028.
                     </p>
 
                     <p className="text-muted-foreground">
