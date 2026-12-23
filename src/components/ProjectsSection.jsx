@@ -1,14 +1,55 @@
+import mealbotImage from "@/projects/mealbot_output.png";
 
 const projects = [
     {
         id: 1,
         title: "MealBot",
-        description: "yada yada yada",
-        image: "/project/mealbot_output.png",
-        tags: ["React", "Flask", "Tailwind CSS", "Gemini API"]
+        description: "An AI-powered nutrition tracking app that generates personalized meal plans with the Gemini API. Built by a team of three, with a Flask REST backend and a modular React front end.",
+        image: mealbotImage,
+        imageAlt: "MealBot home screen with meal prep prompt suggestions and a chat box",
+        tags: ["Python", "React", "Flask", "Tailwind CSS", "Gemini API"]
     }
 ]
 
 export const ProjectsSection = () => {
-    return <section></section>;
+    return (
+    <section id="projects" className="py-24 px-4 relative">
+        <div className="container mx-auto max-w-5xl">
+            <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
+                Featured <span className="text-primary">Projects</span>
+            </h2>
+
+            <div className="flex flex-wrap justify-center gap-6">
+                {projects.map((project) => (
+                    <div
+                    key={project.id}
+                    className="card-hover bg-card border border-border rounded-xl overflow-hidden w-full max-w-xl text-left"
+                    >
+                        <img
+                        src={project.image}
+                        alt={project.imageAlt}
+                        width={1918}
+                        height={1126}
+                        className="w-full h-auto border-b border-border"
+                        />
+                        <div className="p-6">
+                            <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
+                            <p className="text-muted-foreground mb-4">{project.description}</p>
+                            <div className="flex flex-wrap gap-2">
+                                {project.tags.map((tag) => (
+                                    <span
+                                    key={tag}
+                                    className="px-3 py-1 text-sm font-medium rounded-full bg-primary/10 text-primary"
+                                    >
+                                        {tag}
+                                    </span>
+                                ))}
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+    );
 };

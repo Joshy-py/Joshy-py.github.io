@@ -2,7 +2,7 @@ import { Code, Terminal, Brain } from "lucide-react";
 
 export const SkillsSection = () => {
     return (
-    <section className="py-16 px-4 bg-background transition-colors duration-300">
+    <section id="skills" className="py-16 px-4 bg-background transition-colors duration-300">
         <div className="container mx-auto max-w-5xl">
             
             {/* Header */}
