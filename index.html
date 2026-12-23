@@ -1,9 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Dark by default; switch before first paint if the visitor chose light
+      if (localStorage.getItem("theme-choice") === "light") {
+        document.documentElement.classList.remove("dark");
+      }
+    </script>
     <title>Joshua Akoda</title>
     <meta name="description" content="Joshua Akoda is a computer engineering student at the University of Maryland who builds full-stack web apps and embedded systems. See projects, skills and resume." />
     <link rel="canonical" href="https://joshy-py.github.io/" />

@@ -1,32 +1,18 @@
 import { Sun, Moon } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { cn } from '@/lib/utils';
 
 export const ThemeToggle = () => {
-    const [isDarkMode, setIsDarkMode] = useState(false);
-
-    useEffect (() => {
-        const storedTheme = localStorage.getItem("theme")
-        if (storedTheme === "dark") {
-            document.documentElement.classList.add("dark");
-            setIsDarkMode(true);
-        } else {
-            document.documentElement.classList.remove("dark");
-            localStorage.setItem("theme", "light");
-            setIsDarkMode(false);
-        }
-    }, []);
+    // index.html sets the starting theme before the page renders
+    const [isDarkMode, setIsDarkMode] = useState(
+        () => document.documentElement.classList.contains("dark")
+    );
 
     const toggleTheme = () => {
-        if (isDarkMode) {
-            document.documentElement.classList.remove("dark");
-            localStorage.setItem("theme", "light");
-            setIsDarkMode(false);
-        } else {
-            document.documentElement.classList.add("dark");
-            localStorage.setItem("theme", "dark");
-            setIsDarkMode(true);
-        }
+        const nextIsDark = !isDarkMode;
+        document.documentElement.classList.toggle("dark", nextIsDark);
+        localStorage.setItem("theme-choice", nextIsDark ? "dark" : "light");
+        setIsDarkMode(nextIsDark);
     };
 
     return (
