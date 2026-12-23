@@ -32,7 +32,7 @@ export const SkillsSection = () => {
                     Technical Expertise
                 </h2>
                 <p className="mt-3 text-lg text-muted-foreground max-w-2xl mx-auto">
-                    A snapshot of the languages, tools, and foundational concepts I work with.
+                    A snapshot of the languages, tools, and concepts I work with.
                 </p>
             </div>
 
