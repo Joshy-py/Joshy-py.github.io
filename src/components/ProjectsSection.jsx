@@ -1,4 +1,4 @@
-import { Cpu } from "lucide-react";
+import { Cpu, Github } from "lucide-react";
 import mealbotImage from "@/projects/mealbot_output.png";
 
 const projects = [
@@ -8,7 +8,8 @@ const projects = [
         description: "An AI-powered nutrition tracking app that generates personalized meal plans with the Gemini API. Built by a team of three, with a Flask REST backend and a modular React front end.",
         image: mealbotImage,
         imageAlt: "MealBot home screen with meal prep prompt suggestions and a chat box",
-        tags: ["Python", "React", "Flask", "Tailwind CSS", "Gemini API"]
+        tags: ["Python", "React", "Flask", "Tailwind CSS", "Gemini API"],
+        repo: "https://github.com/Iuumi/mealbot__bitcamp2025"
     },
     {
         id: 2,
@@ -59,6 +60,18 @@ export const ProjectsSection = () => {
                                     </span>
                                 ))}
                             </div>
+                            {project.repo && (
+                                <a
+                                href={project.repo}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`View ${project.title} code on GitHub`}
+                                className="mt-5 inline-flex items-center gap-2 font-medium text-foreground/80 hover:text-primary transition-colors duration-300"
+                                >
+                                    <Github className="h-5 w-5" />
+                                    View Code
+                                </a>
+                            )}
                         </div>
                     </div>
                 ))}
